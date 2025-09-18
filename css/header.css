@@ -1,0 +1,994 @@
+/* 기본 설정 */
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    padding-top: 180px; /* 헤더 + 서브네비 박스 높이에 맞춰 조정 */
+    background-color: #f8f6f0;
+    color: #2c2c2c;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+/* 헤더 전체 */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 9999;
+    background-color: #ffffff;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 이벤트 배너 */
+.event {
+    width: 100%;
+    background: linear-gradient(135deg, #7ba05b, #2d5016);
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 12px 0;
+    letter-spacing: 0.5px;
+}
+
+.event a {
+    color: white;
+}
+
+/* 메인 네비게이션 바 - 한 줄 구성 */
+.mainnav {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid rgba(139, 115, 85, 0.1);
+}
+
+.navbar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    min-height: 70px;
+    gap: 40px;
+}
+
+/* 로고 영역 */
+.logo-section {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+}
+
+.logo-section h1 {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    max-width: 160px;
+    height: auto;
+    max-height: 50px;
+    object-fit: contain;
+}
+
+/* 네비게이션 메뉴 영역 - 중앙 */
+.nav-menu {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    height: 100%;
+}
+
+.nav-menu li {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu > ul > li > a {
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.nav-menu > ul > li > a:hover,
+.nav-menu > ul > li.active > a {
+    color: #2d5016;
+    background-color: rgba(45, 80, 22, 0.1);
+}
+
+/* 서브 네비게이션 박스 수정 */
+.subnav-box {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e8e2d5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    /* 항상 표시되도록 수정 */
+    display: block;
+    min-height: 60px;
+}
+
+.subnav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+}
+
+.subnav-content {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.subnav-content.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.subnav-content a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    position: relative;
+    text-decoration: none;
+}
+
+.subnav-content a:hover {
+    color: #2d5016;
+    background: linear-gradient(135deg, rgba(45, 80, 22, 0.08), rgba(123, 160, 91, 0.12));
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(123, 160, 91, 0.2);
+}
+
+.subnav-content a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(135deg, #7ba05b, #2d5016);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.subnav-content a:hover::before {
+    width: 80%;
+}
+
+/* 서브메뉴 데이터 숨김 */
+.nav-dropdown {
+    display: none !important;
+}
+
+/* 아이콘 영역 - 우측 */
+.icon-section {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.icon-button:hover {
+    background-color: rgba(141, 183, 107, 0.1);
+    transform: translateY(-2px);
+}
+
+.icon-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.icon-button:hover .icon-img {
+    filter: brightness(0.8);
+}
+
+/* 마이페이지 드롭다운 - 호버 문제 수정 */
+.mypage {
+    position: relative;
+}
+
+.mypagesub {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #ffffff;
+    display: none;
+    flex-direction: column;
+    min-width: 200px;
+    padding: 12px 0;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15), 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: 2px solid #e8e2d5;
+    z-index: 999;
+    margin-top: 8px; /* 간격 줄임 */
+    backdrop-filter: blur(10px);
+}
+
+/* 호버 영역 연결을 위한 가상 요소 */
+.mypagesub::before {
+    content: '';
+    position: absolute;
+    top: -12px; /* 위쪽 간격 메우기 */
+    right: 10px;
+    width: 40px;
+    height: 12px;
+    background: transparent;
+}
+
+/* 화살표 (별도 요소로 분리) */
+.mypagesub::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid #ffffff;
+    filter: drop-shadow(0 -2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.mypagesub li {
+    margin: 0;
+    padding: 0;
+}
+
+.mypagesub li a {
+    display: block;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    margin: 2px 8px;
+    position: relative;
+    line-height: 1.4;
+}
+
+.mypagesub li:hover {
+    background: none;
+}
+
+.mypagesub li a:hover {
+    background: linear-gradient(135deg, rgba(45, 80, 22, 0.08), rgba(123, 160, 91, 0.12));
+    color: #2d5016;
+    transform: translateX(3px);
+    font-weight: 600;
+}
+
+.mypagesub li a::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background: linear-gradient(135deg, #7ba05b, #2d5016);
+    transition: width 0.2s ease;
+    border-radius: 8px 0 0 8px;
+}
+
+.mypagesub li a:hover::before {
+    width: 3px;
+}
+
+.mypagesub li:first-child a {
+    margin-top: 6px;
+}
+
+.mypagesub li:last-child a {
+    margin-bottom: 6px;
+}
+
+.mypage:hover .mypagesub {
+    display: flex;
+    animation: fadeInDropdown 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mypage:hover .icon-button {
+    background-color: rgba(45, 80, 22, 0.08);
+    transform: translateY(-1px);
+}
+
+/* 검색 입력창 컨테이너 */
+.search-container {
+    position: relative;
+}
+
+.search-input-wrapper {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    border: 2px solid #e8e2d5;
+    z-index: 999;
+    margin-top: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    min-width: 300px;
+    backdrop-filter: blur(10px);
+}
+
+.search-input-wrapper.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 검색창 화살표 */
+.search-input-wrapper::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid #ffffff;
+    filter: drop-shadow(0 -2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* 검색 폼 */
+.search-form {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-input {
+    flex: 1;
+    padding: 12px 16px;
+    border: none; /* 기존 테두리 제거 */
+    border-bottom: 1px solid #e8e2d5; /* 하단에만 얇은 테두리 */
+    border-radius: 0; /* 둥근 모서리 제거 */
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: transparent; /* 배경 투명하게 */
+}
+
+.search-input:focus {
+    outline: none;
+    background: transparent;
+    box-shadow: none; /* 그림자 제거 */
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-submit {
+    padding: 12px 16px;
+    background: linear-gradient(135deg, #7ba05b, #2d5016);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.search-submit:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(123, 160, 91, 0.3);
+}
+
+.search-submit:active {
+    transform: translateY(0);
+}
+
+/* 검색 아이콘 활성화 상태 */
+.search-container.active .icon-button {
+    background-color: rgba(123, 160, 91, 0.1);
+    transform: translateY(-1px);
+}
+
+/* 햄버거 메뉴 */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    width: 30px;
+    height: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    position: relative;
+    z-index: 10001;
+}
+
+.hamburger span {
+    width: 100%;
+    height: 3px;
+    background-color: #2d5016;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+    transform-origin: center;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* 모바일 메뉴 */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background-color: #ffffff;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    transition: right 0.3s ease;
+    z-index: 10000;
+    overflow-y: auto;
+}
+
+.mobile-menu.active {
+    right: 0;
+}
+
+/* 모바일 메뉴 헤더 */
+.mobile-menu-header {
+    padding: 20px;
+    border-bottom: 1px solid #e8e2d5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f6f0;
+}
+
+.mobile-menu-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2d5016;
+}
+
+.mobile-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.mobile-close:hover {
+    background-color: rgba(45, 80, 22, 0.1);
+    color: #2d5016;
+}
+
+/* 모바일 아이콘 메뉴 섹션 */
+.mobile-icons {
+    padding: 20px;
+    border-bottom: 1px solid #e8e2d5;
+    background: white;
+}
+
+.mobile-icons-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.mobile-icon-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mobile-icon-item {
+    margin-bottom: 8px;
+}
+
+.mobile-icon-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 8px;
+    color: #333;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.mobile-icon-link:hover {
+    background-color: #f8f6f0;
+    color: #2d5016;
+    transform: translateX(3px);
+}
+
+.mobile-icon-link .icon-img {
+    width: 20px;
+    height: 20px;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.mobile-icon-link:hover .icon-img {
+    opacity: 1;
+}
+
+/* 모바일 검색 섹션 */
+.mobile-search {
+    padding: 15px 20px;
+    border-bottom: 1px solid #e8e2d5;
+    background: white;
+}
+
+.mobile-search-form {
+    display: flex;
+    gap: 8px;
+}
+
+.mobile-search-input {
+    flex: 1;
+    border: 1px solid #e8e2d5;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 14px;
+    background: #f8f6f0;
+    transition: all 0.3s ease;
+}
+
+.mobile-search-input:focus {
+    outline: none;
+    border-color: #2d5016;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(45, 80, 22, 0.1);
+}
+
+.mobile-search-submit {
+    background: linear-gradient(135deg, #7ba05b, #2d5016);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.mobile-search-submit:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(123, 160, 91, 0.3);
+}
+
+/* 모바일 네비게이션 메뉴 */
+.mobile-nav-section {
+    padding-top: 10px;
+}
+
+.mobile-toggle {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 18px 20px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.mobile-toggle:hover {
+    background-color: #f8f8f8;
+}
+
+.mobile-toggle::after {
+    content: '+';
+    position: absolute;
+    right: 20px;
+    font-size: 18px;
+    transition: transform 0.3s ease;
+    color: #666;
+}
+
+.mobile-toggle.active::after {
+    transform: rotate(45deg);
+}
+
+.mobile-submenu {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #f8f8f8;
+    transition: max-height 0.3s ease;
+}
+
+.mobile-submenu.active {
+    max-height: 300px;
+}
+
+.mobile-submenu a {
+    display: block;
+    padding: 12px 40px;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e5e5;
+    transition: color 0.3s ease;
+}
+
+.mobile-submenu a:hover {
+    color: #2d5016;
+    background-color: #f0f0f0;
+}
+
+.mobile-submenu li:last-child a {
+    border-bottom: none;
+}
+
+/* 모바일 오버레이 */
+.mobile-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9998;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.mobile-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 드롭다운 애니메이션 */
+@keyframes fadeInDropdown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 스크롤 방지 클래스 */
+body.no-scroll {
+    overflow: hidden;
+}
+
+/* 접근성을 위한 포커스 스타일 */
+.hamburger:focus,
+.mobile-menu a:focus,
+.mobile-menu button:focus,
+.subnav-content a:focus,
+.mypagesub a:focus,
+.search-input:focus,
+.search-submit:focus {
+    outline: 2px solid #7ba05b;
+    outline-offset: 2px;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 1200px) {
+    .navbar-container,
+    .subnav-container {
+        padding: 15px 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 100px;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-menu {
+        display: none;
+    }
+    
+    .subnav-box {
+        display: none;
+    }
+    
+    /* 아이콘들 숨기기 - 검색과 장바구니, 마이페이지 버튼 숨김 */
+    .icon-section > .mypage,
+    .icon-section > .icon-button:not(.hamburger),
+    .icon-section > .search-container {
+        display: none;
+    }
+    
+    .navbar-container {
+        padding: 15px 20px;
+        justify-content: space-between;
+    }
+    
+    /* 로고 중앙 정렬을 위해 navbar 조정 */
+    .logo-section {
+        flex: 1;
+        text-align: center;
+    }
+    
+    .logo-img {
+        max-width: 120px;
+        max-height: 40px;
+    }
+    
+    .mypagesub,
+    .search-input-wrapper {
+        display: none !important;
+    }
+    
+    /* 카테고리 네비게이션 반응형 */
+    .category-nav {
+        margin: 60px 0;
+    }
+    
+    .nav-items {
+        gap: 20px;
+    }
+    
+    .nav-item a {
+        width: 100px;
+        height: 100px;
+        padding: 20px;
+    }
+    
+    .nav-item img {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .nav-item span {
+        font-size: 12px;
+    }
+    
+    /* 섹션 패딩 조정 */
+    .product-section,
+    .content-section,
+    .brand-story {
+        padding-left: 20px;
+        padding-right: 20px;
+        margin: 80px 0;
+    }
+    
+    .section-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .product-grid,
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .story-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .story-text {
+        padding: 30px 20px;
+    }
+    
+    .story-text h2 {
+        font-size: 1.6rem;
+    }
+    
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .service-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+    
+    .service-item img {
+        align-self: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 100px;
+    }
+    
+    .mobile-menu {
+        width: 280px;
+        right: -280px;
+    }
+    
+    .mobile-menu.active {
+        right: 0;
+    }
+    
+    .navbar-container {
+        padding: 12px 15px;
+    }
+    
+    .icon-section {
+        gap: 10px;
+    }
+    
+    .icon-button {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .logo-img {
+        max-width: 100px;
+        max-height: 35px;
+    }
+    
+    .nav-item a {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .section-header h2 {
+        font-size: 1.6rem;
+    }
+    
+    .story-text {
+        padding: 25px 15px;
+    }
+    
+    .service-item {
+        padding: 20px;
+    }
+    
+    .product-section,
+    .content-section,
+    .brand-story {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+/* 스크롤바 커스터마이징 (모바일 메뉴) */
+.mobile-menu::-webkit-scrollbar {
+    width: 4px;
+}
+
+.mobile-menu::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.mobile-menu::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 2px;
+}
+
+.mobile-menu::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* 데스크톱에서 모바일 메뉴 숨기기 */
+@media (min-width: 769px) {
+    .mobile-menu,
+    .mobile-overlay {
+        display: none !important;
+    }
+    
+    .hamburger {
+        display: none !important;
+    }
+}

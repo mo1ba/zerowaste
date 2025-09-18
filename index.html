@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>제로웨이스트 라이프스타일</title>
+</head>
+<body>
+    <header>
+        <!-- 이벤트 배너 -->
+        <div class="event">
+            <a href=""><strong>지금 가입하고 적립금 3,000원 받아가세요! 지구와 함께하는 첫걸음</strong></a>
+        </div>
+
+        <!-- 메인 네비게이션 바 -->
+        <nav class="mainnav">
+            <div class="navbar-container">
+                <!-- 로고 영역 -->
+                <div class="logo-section">
+                    <h1><a href="./index.html"><img src="./img/headerimg/logo.png" alt="로고" class="logo-img"></a></h1>
+                </div>
+
+                <!-- 네비게이션 메뉴 영역 -->
+                <div class="nav-menu">
+                    <ul>
+                        <li>
+                            <a href="./shop.html">SHOP</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">New Products</a></li>
+                                <li><a href="">베스트 · Best Seller</a></li>
+                                <li><a href="">리빙 · Living</a></li>
+                                <li><a href="">주방 · Kitchen</a></li>
+                                <li><a href="">욕실 · Bathroom</a></li>
+                                <li><a href="">선물 · Gift</a></li>
+                                <li><a href="">SALE</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="./about.html">브랜드 이야기</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">Brand Story</a></li>
+                                <li><a href="">Save a Life</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">같이의 가치</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">자원순환</a></li>
+                                <li><a href="">환경 프로그램</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">문의사항</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">리뷰</a></li>
+                                <li><a href="">1:1 문의</a></li>
+                                <li><a href="">대량주문</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="./notice.html">공지사항</a></li>
+                    </ul>
+                </div>
+
+                <!-- 아이콘 영역 -->
+                <div class="icon-section">
+                    <!-- 마이페이지 -->
+                    <div class="mypage">
+                        <button class="icon-button" aria-label="마이페이지">
+                            <img src="./img/headerimg/icon_mypage.png" alt="마이페이지" class="icon-img">
+                        </button>
+                        <ul class="mypagesub">
+                            <li><a href="./login.html">로그인</a></li>
+                            <li><a href="">회원가입</a></li>
+                            <li><a href="">주문조회</a></li>
+                            <li><a href="">내정보수정</a></li>
+                            <li><a href="">찜리스트</a></li>
+                            <li><a href="">1:1 문의</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 장바구니 -->
+                    <button class="icon-button" aria-label="장바구니">
+                        <img src="./img/headerimg/icon_cart.png" alt="장바구니" class="icon-img">
+                    </button>
+
+                    <!-- 검색 -->
+                    <div class="search-container">
+                        <button class="icon-button search-toggle" aria-label="검색">
+                            <img src="./img/headerimg/icon_search.png" alt="검색" class="icon-img">
+                        </button>
+                        <div class="search-input-wrapper">
+                            <form class="search-form" action="" method="GET">
+                                <input 
+                                    type="text" 
+                                    class="search-input" 
+                                    name="search" 
+                                    placeholder="상품명을 입력하세요..." 
+                                    autocomplete="off"
+                                >
+                                <button type="submit" class="search-submit">검색</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- 햄버거 메뉴 (모바일) -->
+                    <button class="hamburger" aria-label="메뉴">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 서브 네비게이션 박스 -->
+        <div class="subnav-box">
+            <div class="subnav-container">
+                <div class="subnav-content">
+                    <!-- 서브메뉴가 여기에 동적으로 표시됩니다 -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 모바일 메뉴 -->
+    <div class="mobile-menu" id="mobileMenu">
+        <!-- 모바일 메뉴 헤더 -->
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-title">MENU</div>
+            <button class="mobile-close" id="mobileClose">×</button>
+        </div>
+
+        <!-- 모바일 아이콘 메뉴 -->
+        <div class="mobile-icons">
+            <div class="mobile-icons-title">계정 & 서비스</div>
+            <ul class="mobile-icon-list">
+                <li class="mobile-icon-item">
+                    <a href="./login.html" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="마이페이지" class="icon-img">
+                        <span>로그인</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>회원가입</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>주문조회</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                       <img src="./img/headerimg/icon_cart.png" alt="회원가입" class="icon-img">
+                        <span>장바구니</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>찜리스트</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>1:1 문의</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 모바일 검색 -->
+        <div class="mobile-search">
+            <form class="mobile-search-form" action="" method="GET">
+                <input 
+                    type="text" 
+                    class="mobile-search-input" 
+                    name="search" 
+                    placeholder="상품명을 입력하세요..." 
+                    autocomplete="off"
+                >
+                <button type="submit" class="mobile-search-submit">검색</button>
+            </form>
+        </div>
+
+        <!-- 모바일 네비게이션 메뉴 -->
+        <div class="mobile-nav-section">
+            <ul>
+                <li>
+                    <button class="mobile-toggle" data-target="shop">
+                        SHOP
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">New Products</a></li>
+                        <li><a href="">베스트 · Best Seller</a></li>
+                        <li><a href="">리빙 · Living</a></li>
+                        <li><a href="">주방 · Kitchen</a></li>
+                        <li><a href="">욕실 · Bathroom</a></li>
+                        <li><a href="">선물 · Gift</a></li>
+                        <li><a href="">SALE</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="brand">
+                        브랜드 이야기
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">Brand Story</a></li>
+                        <li><a href="">Save a Life</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="value">
+                        같이의 가치
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">자원순환</a></li>
+                        <li><a href="">환경 프로그램</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="inquiry">
+                        문의사항
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">리뷰</a></li>
+                        <li><a href="">1:1 문의</a></li>
+                        <li><a href="">대량주문</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="./notice.html">공지사항</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <main>
+        <!-- 메인 배너 Swiper -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="./img/mainbannerimg/banner1.png" alt="메인 배너 1">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./img/mainbannerimg/banner2.png" alt="메인 배너 2">
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+
+        <!-- 카테고리 네비게이션 -->
+        <section class="category-nav"> 
+            <div class="nav-items">
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/new.png" alt="NEW" width="70">
+                        <span>NEW</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/best.png" alt="BEST" width="70">
+                        <span>BEST</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/l.png" alt="리빙" width="70">
+                        <span>리빙</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/k.png" alt="주방" width="70">
+                        <span>주방</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/t.png" alt="욕실" width="70">
+                        <span>욕실</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/gift.png" alt="선물" width="70">
+                        <span>선물</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="">
+                        <img src="./img/subbannerimg/sale.png" alt="세일" width="70">
+                        <span>세일</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 베스트셀러 제품 섹션 -->
+        <section class="best-seller-section">
+            <div class="section-header">
+                <h2>BEST SELLER</h2>
+                <a href="" class="more-link">전체보기 ></a>
+            </div>
+            
+            <div class="swiper product-swiper" id="bestSellerSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/toothbrushrack.png" alt="규조토 칫솔꽂이" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>규조토 칫솔꽂이</h3>
+                                    <p class="price">3,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/toothbrush.png" alt="마루 대나무 칫솔" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>마루 대나무 칫솔</h3>
+                                    <p class="price">6,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/Toothbrushrack2.jpg" alt="착 칫솔걸이" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>착 칫솔걸이</h3>
+                                    <p class="price">3,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/휴대용 와입스.PNG" alt="휴대용 와입스" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>휴대용 와입스</h3>
+                                    <p class="price">3,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/친환경 밀랍랩.jpg" alt="친환경 밀랍랩" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>친환경 밀랍랩</h3>
+                                    <p class="price">2,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/stainlessstraw.jpg" alt="스테인리스 빨대" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>스테인리스 빨대</h3>
+                                    <p class="price">4,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/naturalshampoobar.jpg" alt="천연 샴푸 바" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>천연 샴푸 바</h3>
+                                    <p class="price">8,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/wooddonutclip.jpg" alt="우드 도넛 클립" loading="lazy">
+                                    <div class="product-badges">
+                                        <span class="badge eco">친환경</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>우드 도넛 클립</h3>
+                                    <p class="price">4,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 신상품 섹션 -->
+<section class="best-seller-section">
+            <div class="section-header">
+                <h2>NEW ARRIVALS</h2>
+                <a href="" class="more-link">전체보기 ></a>
+            </div>
+            
+            <div class="swiper product-swiper" id="bestSellerSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/siliconesoapstand.webp" alt="실리콘 비누받침" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>실리콘 비누받침</h3>
+                                    <p class="price">4,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/organiccottonsoapnet.jpg" alt="" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>유기농 면비누망</h3>
+                                    <p class="price">2,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/bambuyanhotelTowel.png" alt="뱀부얀 호텔수건" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>뱀부얀 호텔수건 1P</h3>
+                                    <p class="price">6,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/stainlesssteeltumbler.png" alt="스테인리스 텀블러" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>스테인리스 텀블러</h3>
+                                    <p class="price">16,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/친환경 밀랍랩.jpg" alt="친환경 밀랍랩" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>친환경 밀랍랩</h3>
+                                    <p class="price">2,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/stainlessstraw.jpg" alt="스테인리스 빨대" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>스테인리스 빨대</h3>
+                                    <p class="price">4,500원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/naturalshampoobar.jpg" alt="천연 샴푸 바" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>천연 샴푸 바</h3>
+                                    <p class="price">8,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="swiper-slide">
+                        <article class="product-item">
+                            <a href="">
+                                <div class="product-image">
+                                    <img src="./img/productimg/wooddonutclip.jpg" alt="우드 도넛 클립" loading="lazy">
+                                    <div class="product-badges">
+                                         <span class="badge new">신상품</span>
+                                    </div>
+                                </div>
+                                <div class="product-info">
+                                    <h3>우드 도넛 클립</h3>
+                                    <p class="price">4,000원</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Save a Life 섹션 -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2>SAVE A LIFE</h2>
+                <p class="section-subtitle">제로웨이스트로 지구를 구해요</p>
+            </div>
+            <div class="content-grid">
+                <article class="content-item">
+                    <a href="">
+                        <div class="content-image">
+                            <img src="./img/saveimg/plastics.jpg" alt="생분해 플라스틱" loading="lazy">
+                        </div>
+                        <div class="content-info">
+                            <span class="content-tag">#제로웨이스트</span>
+                            <h3>왜 생분해 플라스틱일까요?</h3>
+                            <p>환경을 생각한 소재 선택의 중요성</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="content-item">
+                    <a href="">
+                        <div class="content-image">
+                            <img src="./img/친환경 수세미.jpg" alt="친환경 수세미" loading="lazy">
+                        </div>
+                        <div class="content-info">
+                            <span class="content-tag">#제로웨이스트</span>
+                            <h3>친환경 수세미가 맞나요?</h3>
+                            <p>진짜 친환경 제품 구별하는 법</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="content-item">
+                    <a href="">
+                        <div class="content-image">
+                            <img src="./img/saveimg/discharge.jpg" alt="종이팩 분리배출" loading="lazy">
+                        </div>
+                        <div class="content-info">
+                            <span class="content-tag">#제로웨이스트</span>
+                            <h3>종이팩 분리배출 제대로 알기</h3>
+                            <p>올바른 분리배출 방법 안내</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 브랜드 스토리 섹션 -->
+        <section class="brand-story">
+            <div class="story-content">
+                <div class="story-image">
+                    <img src="./img/saveimg/greentree.jpg" alt="녹색나무" loading="lazy">
+                </div>
+                <div class="story-text">
+                    <h2>바몰의 약속</h2>
+                    <p>생명과 환경을 사랑으로 회복시키는 제로웨이스트 플랫폼입니다.</p>
+                    <p>덕분愛는 우리의 사랑과 작은 실천으로 지구가 회복할 수 있다고 믿습니다.</p>
+                    <p>플라스틱이라는 편리함이 이제는 고통으로 다가온 현 상황에서 지구와 함께하는 지속가능한 생활을 제안합니다.</p>
+                    <a href="#" class="story-link">더 알아보기</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <!-- 상단 링크 네비게이션 -->
+            <div class="footer-nav">
+                <a href="#">회사소개</a>
+                <a href="#">이용약관</a>
+                <a href="#">개인정보처리방침</a>
+                <a href="#">이용안내</a>
+            </div>
+
+            <!-- 메인 정보 섹션 -->
+            <div class="footer-main">
+                <div class="footer-section">
+                    <h3>ZERO WASTE STORE</h3>
+                    <ul>
+                        <li class="highlight">영업일 및 운영시간</li>
+                        <li>월 ~ 금 / 12시 ~ 20시</li>
+                        <li>일요일, 공휴일 휴무</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>BANK INFO</h3>
+                    <ul>
+                        <li class="highlight">1005-201-915071</li>
+                        <li>우리은행</li>
+                        <li>예금주 : ㈜오렌컴퍼니</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>CUSTOMER CENTER</h3>
+                    <ul>
+                        <li class="highlight">02-6092-8575</li>
+                        <li>평일 / 12시 - 18시</li>
+                        <li><a href="mailto:hello@oren.co.kr">hello@oren.co.kr</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 회사 정보 -->
+            <div class="company-details">
+                <div class="company-row">㈜바몰컴퍼니&nbsp;&nbsp;&nbsp;&nbsp;대표 : 김석영&nbsp;&nbsp;&nbsp;&nbsp;사업자등록번호 : 114-86-90839&nbsp;&nbsp;&nbsp;&nbsp;사업자번호조회 &gt;&nbsp;&nbsp;&nbsp;&nbsp;통신판매업신고번호 : 2024-서울서초-3472</div>
+                <div class="company-row">전화 : 02-6959-4479&nbsp;&nbsp;&nbsp;&nbsp;주소 : 서울특별시 서초구 효령로 276(서초동) 203</div>
+                <div class="company-row">개인정보관리자 : <a href="mailto:privacy@oren.co.kr">privacy@oren.co.kr</a></div>
+            </div>
+
+            <!-- 하단 안내 텍스트 -->
+            <div class="footer-notice">
+                고객님은 안전거래를 위해 현금 등으로 결제시 저희 쇼핑몰에서 가입한 PG 사의 구매안전서비스를 이용하실 수 있습니다.
+            </div>
+
+            <div class="footer-copyright">
+                copyright. 2024. oren.co.kr All rights reserved. site by <a href="#">OREN Team</a>
+            </div>
+
+            <!-- 인증 마크 -->
+            <div class="certification-marks">
+                <div class="cert-item">KG이니시스 에스크로</div>
+                <div class="cert-item">KG이니시스 안전결제</div>
+                <div class="cert-item">공정거래위원회</div>
+                <div class="cert-item">한국소비자원</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/header.js"></script>
+    <script src="./js/exindex.js"></script>
+</body>
+</html>

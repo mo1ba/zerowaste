@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/about.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    
+</head>
+<body>
+    <header>
+        <!-- 이벤트 배너 -->
+        <div class="event">
+            <a href=""><strong>지금 가입하고 적립금 3,000원 받아가세요! 지구와 함께하는 첫걸음</strong></a>
+        </div>
+
+        <!-- 메인 네비게이션 바 -->
+        <nav class="mainnav">
+            <div class="navbar-container">
+                <!-- 로고 영역 -->
+                <div class="logo-section">
+                    <h1><a href="./index.html"><img src="./img/headerimg/logo.png" alt="로고" class="logo-img"></a></h1>
+                </div>
+
+                <!-- 네비게이션 메뉴 영역 -->
+                <div class="nav-menu">
+                    <ul>
+                        <li>
+                            <a href="./shop.html">SHOP</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">New Products</a></li>
+                                <li><a href="">베스트 · Best Seller</a></li>
+                                <li><a href="">리빙 · Living</a></li>
+                                <li><a href="">주방 · Kitchen</a></li>
+                                <li><a href="">욕실 · Bathroom</a></li>
+                                <li><a href="">선물 · Gift</a></li>
+                                <li><a href="">SALE</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="./about.html">브랜드 이야기</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">Brand Story</a></li>
+                                <li><a href="">Save a Life</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">같이의 가치</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">자원순환</a></li>
+                                <li><a href="">환경 프로그램</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">문의사항</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">리뷰</a></li>
+                                <li><a href="">1:1 문의</a></li>
+                                <li><a href="">대량주문</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="./notice.html">공지사항</a></li>
+                    </ul>
+                </div>
+
+                <!-- 아이콘 영역 -->
+                <div class="icon-section">
+                    <!-- 마이페이지 -->
+                    <div class="mypage">
+                        <button class="icon-button" aria-label="마이페이지">
+                            <img src="./img/headerimg/icon_mypage.png" alt="마이페이지" class="icon-img">
+                        </button>
+                        <ul class="mypagesub">
+                            <li><a href="./login.html">로그인</a></li>
+                            <li><a href="">회원가입</a></li>
+                            <li><a href="">주문조회</a></li>
+                            <li><a href="">내정보수정</a></li>
+                            <li><a href="">찜리스트</a></li>
+                            <li><a href="">1:1 문의</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 장바구니 -->
+                    <button class="icon-button" aria-label="장바구니">
+                        <img src="./img/headerimg/icon_cart.png" alt="장바구니" class="icon-img">
+                    </button>
+
+                    <!-- 검색 -->
+                    <div class="search-container">
+                        <button class="icon-button search-toggle" aria-label="검색">
+                            <img src="./img/headerimg/icon_search.png" alt="검색" class="icon-img">
+                        </button>
+                        <div class="search-input-wrapper">
+                            <form class="search-form" action="" method="GET">
+                                <input 
+                                    type="text" 
+                                    class="search-input" 
+                                    name="search" 
+                                    placeholder="상품명을 입력하세요..." 
+                                    autocomplete="off"
+                                >
+                                <button type="submit" class="search-submit">검색</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- 햄버거 메뉴 (모바일) -->
+                    <button class="hamburger" aria-label="메뉴">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 서브 네비게이션 박스 -->
+        <div class="subnav-box">
+            <div class="subnav-container">
+                <div class="subnav-content">
+                    <!-- 서브메뉴가 여기에 동적으로 표시됩니다 -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 모바일 메뉴 -->
+    <div class="mobile-menu" id="mobileMenu">
+        <!-- 모바일 메뉴 헤더 -->
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-title">MENU</div>
+            <button class="mobile-close" id="mobileClose">×</button>
+        </div>
+
+        <!-- 모바일 아이콘 메뉴 -->
+        <div class="mobile-icons">
+            <div class="mobile-icons-title">계정 & 서비스</div>
+            <ul class="mobile-icon-list">
+                <li class="mobile-icon-item">
+                    <a href="./login.html" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="마이페이지" class="icon-img">
+                        <span>로그인</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>회원가입</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>주문조회</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                       <img src="./img/headerimg/icon_cart.png" alt="회원가입" class="icon-img">
+                        <span>장바구니</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>찜리스트</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/headerimg/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>1:1 문의</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 모바일 검색 -->
+        <div class="mobile-search">
+            <form class="mobile-search-form" action="" method="GET">
+                <input 
+                    type="text" 
+                    class="mobile-search-input" 
+                    name="search" 
+                    placeholder="상품명을 입력하세요..." 
+                    autocomplete="off"
+                >
+                <button type="submit" class="mobile-search-submit">검색</button>
+            </form>
+        </div>
+
+        <!-- 모바일 네비게이션 메뉴 -->
+        <div class="mobile-nav-section">
+            <ul>
+                <li>
+                    <button class="mobile-toggle" data-target="shop">
+                        SHOP
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">New Products</a></li>
+                        <li><a href="">베스트 · Best Seller</a></li>
+                        <li><a href="">리빙 · Living</a></li>
+                        <li><a href="">주방 · Kitchen</a></li>
+                        <li><a href="">욕실 · Bathroom</a></li>
+                        <li><a href="">선물 · Gift</a></li>
+                        <li><a href="">SALE</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="brand">
+                        브랜드 이야기
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">Brand Story</a></li>
+                        <li><a href="">Save a Life</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="value">
+                        같이의 가치
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">자원순환</a></li>
+                        <li><a href="">환경 프로그램</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="inquiry">
+                        문의사항
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">리뷰</a></li>
+                        <li><a href="">1:1 문의</a></li>
+                        <li><a href="">대량주문</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="./notice.html">공지사항</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+<main>
+<div class="main-container">
+    <div class="sections-wrapper">
+        <!-- Section 1: Hero -->
+        <section class="section section1 active" data-section="1">
+            <div class="hero-content">
+                <h1 class="hero-title">LIFE CHANGING<br>PLANET SAVING</h1>
+                <p class="hero-subtitle">지구와 나, 모두에게 이로운 선택을 시작합니다</p>
+                <a href="#" class="cta-button">Discover More</a>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-text">SCROLL</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Section 2: Desert/Nature -->
+        <section class="section section2" data-section="2">
+            <div class="content-box">
+                <h2 class="section-title">착한 소비의 시작</h2>
+                <p class="section-description">
+                    작은 변화가 만드는 큰 차이<br>
+                    우리의 선택 하나하나가 지구의 미래를 바꿉니다.<br><br>
+                    플라스틱을 대체하는 천연소재, 생분해성 제품으로<br>
+                    불편함이 아닌 지속가능한 편리함을 제안합니다.<br><br>
+                    일상에서 실천하는 제로웨이스트 라이프<br>
+                    당신과 함께 만들어가는 건강한 지구 이야기
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 3: Products -->
+        <section class="section section3" data-section="3">
+            <div class="section3-content">
+                <h2 class="section3-title">Sustainable Living</h2>
+                <p class="section3-subtitle">나와 지구를 위한 현명한 선택</p>
+                <p class="section3-description">
+                    생명과 환경을 회복시키는 제품들로<br>
+                    버린 이후에도 다시 순환되는 지속가능한 소비를 경험하세요<br><br>
+                    매일의 작은 실천이 더 큰 변화의 시작이 됩니다
+                </p>
+                <a href="#" class="section3-button">Explore Collection</a>
+            </div>
+        </section>
+    </div>
+</div>
+
+    <!-- Pagination -->
+    <nav class="pagination">
+        <div class="pagination-dot active" data-section="Home"></div>
+        <div class="pagination-dot" data-section="Story"></div>
+        <div class="pagination-dot" data-section="Products"></div>
+    </nav>
+</main>
+<footer>
+        <div class="footer-container">
+            <!-- 상단 링크 네비게이션 -->
+            <div class="footer-nav">
+                <a href="#">회사소개</a>
+                <a href="#">이용약관</a>
+                <a href="#">개인정보처리방침</a>
+                <a href="#">이용안내</a>
+            </div>
+
+            <!-- 메인 정보 섹션 -->
+            <div class="footer-main">
+                <div class="footer-section">
+                    <h3>ZERO WASTE STORE</h3>
+                    <ul>
+                        <li class="highlight">영업일 및 운영시간</li>
+                        <li>월 ~ 금 / 12시 ~ 20시</li>
+                        <li>일요일, 공휴일 휴무</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>BANK INFO</h3>
+                    <ul>
+                        <li class="highlight">1005-201-915071</li>
+                        <li>우리은행</li>
+                        <li>예금주 : ㈜오렌컴퍼니</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>CUSTOMER CENTER</h3>
+                    <ul>
+                        <li class="highlight">02-6092-8575</li>
+                        <li>평일 / 12시 - 18시</li>
+                        <li><a href="mailto:hello@oren.co.kr">hello@oren.co.kr</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 회사 정보 -->
+            <div class="company-details">
+                <div class="company-row">㈜바몰컴퍼니&nbsp;&nbsp;&nbsp;&nbsp;대표 : 김석영&nbsp;&nbsp;&nbsp;&nbsp;사업자등록번호 : 114-86-90839&nbsp;&nbsp;&nbsp;&nbsp;사업자번호조회 &gt;&nbsp;&nbsp;&nbsp;&nbsp;통신판매업신고번호 : 2024-서울서초-3472</div>
+                <div class="company-row">전화 : 02-6959-4479&nbsp;&nbsp;&nbsp;&nbsp;주소 : 서울특별시 서초구 효령로 276(서초동) 203</div>
+                <div class="company-row">개인정보관리자 : <a href="mailto:privacy@oren.co.kr">privacy@oren.co.kr</a></div>
+            </div>
+
+            <!-- 하단 안내 텍스트 -->
+            <div class="footer-notice">
+                고객님은 안전거래를 위해 현금 등으로 결제시 저희 쇼핑몰에서 가입한 PG 사의 구매안전서비스를 이용하실 수 있습니다.
+            </div>
+
+            <div class="footer-copyright">
+                copyright. 2024. oren.co.kr All rights reserved. site by <a href="#">OREN Team</a>
+            </div>
+
+            <!-- 인증 마크 -->
+            <div class="certification-marks">
+                <div class="cert-item">KG이니시스 에스크로</div>
+                <div class="cert-item">KG이니시스 안전결제</div>
+                <div class="cert-item">공정거래위원회</div>
+                <div class="cert-item">한국소비자원</div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/header.js"></script>
+    <script src="./js/about.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/header.css">
+</head>
+<body>
+    <header>
+        <!-- 이벤트 배너 -->
+        <div class="event">
+            <a href=""><strong>지금 가입하고 적립금 3,000원 받아가세요! 지구와 함께하는 첫걸음</strong></a>
+        </div>
+
+        <!-- 메인 네비게이션 바 -->
+        <nav class="mainnav">
+            <div class="navbar-container">
+                <!-- 로고 영역 -->
+                <div class="logo-section">
+                    <h1><a href="./index.html"><img src="./img/오랜.png" alt="OREN 로고" class="logo-img"></a></h1>
+                </div>
+
+                <!-- 네비게이션 메뉴 영역 -->
+                <div class="nav-menu">
+                    <ul>
+                        <li>
+                            <a href="./product.html">SHOP</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">New Products</a></li>
+                                <li><a href="">베스트 · Best Seller</a></li>
+                                <li><a href="">리빙 · Living</a></li>
+                                <li><a href="">주방 · Kitchen</a></li>
+                                <li><a href="">욕실 · Bathroom</a></li>
+                                <li><a href="">선물 · Gift</a></li>
+                                <li><a href="">SALE</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">브랜드 이야기</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">Brand Story</a></li>
+                                <li><a href="">Save a Life</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">같이의 가치</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">자원순환</a></li>
+                                <li><a href="">환경 프로그램</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="">문의사항</a>
+                            <ul class="nav-dropdown">
+                                <li><a href="">리뷰</a></li>
+                                <li><a href="">1:1 문의</a></li>
+                                <li><a href="">대량주문</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="./notice.html">공지사항</a></li>
+                    </ul>
+                </div>
+
+                <!-- 아이콘 영역 -->
+                <div class="icon-section">
+                    <!-- 마이페이지 -->
+                    <div class="mypage">
+                        <button class="icon-button" aria-label="마이페이지">
+                            <img src="./img/icon_mypage.png" alt="마이페이지" class="icon-img">
+                        </button>
+                        <ul class="mypagesub">
+                            <li><a href="./login.html">로그인</a></li>
+                            <li><a href="">회원가입</a></li>
+                            <li><a href="">주문조회</a></li>
+                            <li><a href="">내정보수정</a></li>
+                            <li><a href="">찜리스트</a></li>
+                            <li><a href="">1:1 문의</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 장바구니 -->
+                    <button class="icon-button" aria-label="장바구니">
+                        <img src="./img/icon_cart.png" alt="장바구니" class="icon-img">
+                    </button>
+
+                    <!-- 검색 -->
+                    <div class="search-container">
+                        <button class="icon-button search-toggle" aria-label="검색">
+                            <img src="./img/icon_search.png" alt="검색" class="icon-img">
+                        </button>
+                        <div class="search-input-wrapper">
+                            <form class="search-form" action="" method="GET">
+                                <input 
+                                    type="text" 
+                                    class="search-input" 
+                                    name="search" 
+                                    placeholder="상품명을 입력하세요..." 
+                                    autocomplete="off"
+                                >
+                                <button type="submit" class="search-submit">검색</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- 햄버거 메뉴 (모바일) -->
+                    <button class="hamburger" aria-label="메뉴">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 서브 네비게이션 박스 - 반드시 필요 -->
+        <div class="subnav-box">
+            <div class="subnav-container">
+                <div class="subnav-content">
+                    <!-- 서브메뉴가 여기에 동적으로 표시됩니다 -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 모바일 메뉴 -->
+    <div class="mobile-menu" id="mobileMenu">
+        <!-- 모바일 메뉴 헤더 -->
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-title">MENU</div>
+            <button class="mobile-close" id="mobileClose">×</button>
+        </div>
+
+        <!-- 모바일 아이콘 메뉴 -->
+        <div class="mobile-icons">
+            <div class="mobile-icons-title">계정 & 서비스</div>
+            <ul class="mobile-icon-list">
+                <li class="mobile-icon-item">
+                    <a href="./login.html" class="mobile-icon-link">
+                        <img src="./img/icon_mypage.png" alt="마이페이지" class="icon-img">
+                        <span>로그인</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/icon_mypage.png" alt="회원가입" class="icon-img">
+                        <span>회원가입</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/icon_mypage.png" alt="주문조회" class="icon-img">
+                        <span>주문조회</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/icon_cart.png" alt="장바구니" class="icon-img">
+                        <span>장바구니</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/icon_mypage.png" alt="찜리스트" class="icon-img">
+                        <span>찜리스트</span>
+                    </a>
+                </li>
+                <li class="mobile-icon-item">
+                    <a href="#" class="mobile-icon-link">
+                        <img src="./img/icon_mypage.png" alt="1:1 문의" class="icon-img">
+                        <span>1:1 문의</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 모바일 검색 -->
+        <div class="mobile-search">
+            <form class="mobile-search-form" action="" method="GET">
+                <input 
+                    type="text" 
+                    class="mobile-search-input" 
+                    name="search" 
+                    placeholder="상품명을 입력하세요..." 
+                    autocomplete="off"
+                >
+                <button type="submit" class="mobile-search-submit">검색</button>
+            </form>
+        </div>
+
+        <!-- 모바일 네비게이션 메뉴 -->
+        <div class="mobile-nav-section">
+            <ul>
+                <li>
+                    <button class="mobile-toggle" data-target="shop">
+                        SHOP
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">New Products</a></li>
+                        <li><a href="">베스트 · Best Seller</a></li>
+                        <li><a href="">리빙 · Living</a></li>
+                        <li><a href="">주방 · Kitchen</a></li>
+                        <li><a href="">욕실 · Bathroom</a></li>
+                        <li><a href="">선물 · Gift</a></li>
+                        <li><a href="">SALE</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="brand">
+                        브랜드 이야기
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">Brand Story</a></li>
+                        <li><a href="">Save a Life</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="value">
+                        같이의 가치
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">자원순환</a></li>
+                        <li><a href="">환경 프로그램</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="mobile-toggle" data-target="inquiry">
+                        문의사항
+                    </button>
+                    <ul class="mobile-submenu">
+                        <li><a href="">리뷰</a></li>
+                        <li><a href="">1:1 문의</a></li>
+                        <li><a href="">대량주문</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="./notice.html" style="display: block; padding: 15px 20px; color: #2c2c2c; text-decoration: none; font-weight: 500; border-bottom: 1px solid #f0f0f0; font-size: 16px;">공지사항</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <!-- header end -->
+     <!-- main start -->
+      <main>
+      <section>1</section>
+      <section>2</section>
+      <section>3</section>
+      <section>4</section>
+    </main>
+    <script src="./js/header.js"></script>
+</body>
+</html>

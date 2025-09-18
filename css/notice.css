@@ -1,0 +1,293 @@
+/* 메인 컨테이너 */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 40px;
+}
+
+.notice-container h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #2d5016;
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: -0.5px;
+}
+
+/* 아코디언 스타일 */
+.notice-accordion {
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 60px;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    background: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+    width: 100%;
+    text-align: left;
+}
+
+.accordion-header:hover {
+    background-color: #fafafa;
+}
+
+.accordion-header.active {
+    background-color: #f8f8f8;
+}
+
+.accordion-title {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+.meta-info {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    color: #888;
+    font-size: 14px;
+}
+
+.date {
+    color: #666;
+}
+
+.view-count {
+    color: #888;
+}
+
+.view-count span {
+    color: #2d5016;
+    font-weight: 500;
+}
+
+.accordion-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #666;
+    font-size: 18px;
+    margin-left: 15px;
+}
+
+.accordion-header.active .accordion-icon {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: #fafafa;
+}
+
+.accordion-content.active {
+    max-height: 500px;
+}
+
+.accordion-body {
+    padding: 25px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.content-image {
+    width: 100%;
+    max-width: 400px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.content-text {
+    color: #666;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.content-text p {
+    margin-bottom: 15px;
+}
+
+.content-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* 페이지네이션 */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.page-number {
+    padding: 10px 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #666;
+    font-size: 14px;
+}
+
+.page-number:hover {
+    border-color: #2d5016;
+    color: #2d5016;
+}
+
+.page-number.active {
+    background-color: #2d5016;
+    color: white;
+    border-color: #2d5016;
+}
+
+/* 검색 섹션 */
+.search-section {
+    border-top: 1px solid #e5e5e5;
+    padding-top: 40px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.search-select {
+    padding: 10px 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    background: white;
+    color: #666;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #2d5016;
+}
+
+.search-button {
+    padding: 10px 20px;
+    background-color: #2d5016;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: opacity 0.3s ease;
+}
+
+.search-button:hover {
+    opacity: 0.9;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    main {
+        padding: 40px 20px;
+    }
+    
+    .notice-container h2 {
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+    }
+    
+    .accordion-header {
+        padding: 15px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .accordion-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        width: 100%;
+    }
+    
+    .meta-info {
+        gap: 15px;
+        font-size: 13px;
+    }
+    
+    .accordion-icon {
+        position: absolute;
+        right: 20px;
+        top: 20px;
+    }
+    
+    .search-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search-box > * {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .notice-container h2 {
+        font-size: 1.6rem;
+    }
+    
+    .accordion-header {
+        padding: 12px 15px;
+    }
+    
+    .title-text {
+        font-size: 15px;
+    }
+    
+    .accordion-body {
+        padding: 20px 15px;
+    }
+    
+    .accordion-icon {
+        right: 15px;
+        top: 15px;
+    }
+}
